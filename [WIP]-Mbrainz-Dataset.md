@@ -1,6 +1,6 @@
 If you're using this Docker image to follow the Datomic Tutorials or video training, you'll want to load the Mbrainz Dataset. To help make this easy, we've bundled a shell script: `/data/restore-mbrainz.sh`. Before you run this script, however, there are a few modifications you'll need to make to the container running Datomic Pro Starter.
 
-If you're running **boot2docker** on Mac OS X via Virtualbox (as I am), your boot2docker image likely only has 2GB RAM. Stop the boot2docker vm (powerdown state), and increase the RAM. I use 4096 or 4GB of RAM on my Mac Book Pro with 16GB total.
+If you're running **boot2docker** on Mac OS X via Virtualbox (as I am), your boot2docker image likely only has 2GB RAM. Stop the boot2docker vm with `boot2docker down`, and increase the RAM. I use 4096 or 4GB of RAM on my Mac Book Pro with 16GB total.
 
 Next, you'll want to pass two environment variables to the Docker container:
 
